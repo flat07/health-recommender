@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% load static %}
+{% load crispy_forms_tags %}
+{% block content %}
+<div class="container">
+    <h1>Personalized Health Recommender</h1>
+    <form method="post">
+        {% csrf_token %}
+        <div class="row">
+            {% for field in form.visible_fields %}
+                <div class="col-md-6 mb-3">
+                    {{ field|as_crispy_field }}
+                </div>
+            {% endfor %}
+        </div>
+        <button class="btn btn-primary mt-2">Submit</button>
+    </form>
+</div>
+
+
+{% endblock content %}
