@@ -75,7 +75,7 @@ Follow these steps to set up and run the project locally.
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/Alisher007/health-recommender.git
+    git clone https://github.com/flat07/health-recommender.git
     cd health-recommender
     ```
 
@@ -224,7 +224,7 @@ Follow these steps to set up and run the project locally.
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/Alisher007/health-recommender.git
+    git clone https://github.com/flat07/health-recommender.git
     cd health-recommender
     ```
 
@@ -365,7 +365,7 @@ This project is licensed under the MIT License - see the MIT License file for de
 
 Feel free to connect with me on LinkedIn to discuss this project or other exciting opportunities!
 
-**Your Name**
+**Alisher Khalikulov**
 linkedin.com/in/alisher-khalikulov
 
 ---
